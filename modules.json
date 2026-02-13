@@ -1,0 +1,46 @@
+{
+    "name": "winklerin/contig_catalogue",
+    "homePage": "https://github.com/winklerin/contig_catalogue",
+    "repos": {
+        "https://github.com/nf-core/modules.git": {
+            "modules": {
+                "nf-core": {
+                    "fastqc": {
+                        "branch": "master",
+                        "git_sha": "c8e35eb2055c099720a75538d1b8adb3fb5a464c",
+                        "installed_by": ["modules"]
+                    },
+                    "mmseqs/cluster": {
+                        "branch": "master",
+                        "git_sha": "9ef13474c5ed9a2d740b0b8565209be636361b5a",
+                        "installed_by": ["mmseqs_fasta_cluster"]
+                    },
+                    "mmseqs/createdb": {
+                        "branch": "master",
+                        "git_sha": "9ef13474c5ed9a2d740b0b8565209be636361b5a",
+                        "installed_by": ["mmseqs_fasta_cluster"]
+                    },
+                    "mmseqs/createtsv": {
+                        "branch": "master",
+                        "git_sha": "9ef13474c5ed9a2d740b0b8565209be636361b5a",
+                        "installed_by": ["mmseqs_fasta_cluster"]
+                    },
+                    "mmseqs/linclust": {
+                        "branch": "master",
+                        "git_sha": "9ef13474c5ed9a2d740b0b8565209be636361b5a",
+                        "installed_by": ["mmseqs_fasta_cluster"]
+                    }
+                }
+            },
+            "subworkflows": {
+                "nf-core": {
+                    "mmseqs_fasta_cluster": {
+                        "branch": "master",
+                        "git_sha": "9ef13474c5ed9a2d740b0b8565209be636361b5a",
+                        "installed_by": ["subworkflows"]
+                    }
+                }
+            }
+        }
+    }
+}
